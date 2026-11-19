@@ -24,7 +24,7 @@ public class StudentServiceImplement implements StudentService {
 
     @Override 
     public StudentDto createStudent(StudentDto theStudentDto){
-        Student theStudent = StudentMapper.maptoStudent(theStudentDto);
+        Student theStudent = StudentMapper.mapToStudent(theStudentDto);
         Student saved = studentRepo.save(theStudent);
         return StudentMapper.maptoStudentDto(saved);
     }
