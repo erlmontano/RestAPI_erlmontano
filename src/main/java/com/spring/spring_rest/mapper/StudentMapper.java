@@ -18,8 +18,13 @@ public class StudentMapper {
                                 theStudent.getEmail());
     }
 
-    public static Student mapToStudent(StudentDto theStudentDto) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'mapToStudent'");
+    /**
+     * method will map Student to StudentDto
+     */
+    public static Student maptoStudent(StudentDto theStudentDto){
+        return new Student(theStudentDto.getId(),
+                            theStudentDto.getFirstName(),
+                            theStudentDto.getLastName(),
+                            theStudentDto.getEmail());
     }
 }
