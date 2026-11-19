@@ -8,19 +8,13 @@ import com.spring.spring_rest.entity.Student;
  */
 public class StudentMapper {
 
-    //method will map Student to StudentDto
+    /**
+     * method will map Student to StudentDto
+     */
     public static StudentDto maptoStudentDto(Student theStudent){
         return new StudentDto(theStudent.getId(), 
                                 theStudent.getFirstName(),
                                 theStudent.getLastName(),
                                 theStudent.getEmail());
-    }
-
-    //method will map StudentDto to Student
-    public static Student maptoStudent(StudentDto theStudentDto){
-        return new Student(theStudentDto.getId(),
-                            theStudentDto.getFirstName(),
-                            theStudentDto.getLastName(),
-                            theStudentDto.getEmail());
     }
 }

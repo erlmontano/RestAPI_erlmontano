@@ -34,7 +34,9 @@ public class StudentRestController {
         return new ResponseEntity<>(saved, HttpStatus.CREATED);
     }
 
-    // get student REST API
+    /**
+     * Get student API
+     */
     @GetMapping("{id}")
     public ResponseEntity<StudentDto> getStudentById(@PathVariable Long id) {
         StudentDto studentDto = studentService.getStudentById(id);
